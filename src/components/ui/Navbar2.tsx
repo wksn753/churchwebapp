@@ -15,7 +15,7 @@ import {
   Sparkles,
 } from "lucide-react";
 
-export default function Navbar() {
+export default function Navbar2() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
@@ -28,8 +28,8 @@ export default function Navbar() {
   }, []);
 
   const navItems = [
-    { icon: Home, label: "Home", href: "#" },
-    { icon: Layers, label: "Projects", href: "#" },
+    { icon: Home, label: "Home", href: "/home-groups" },
+    { icon: Layers, label: "Worship", href: "/worship" },
     { icon: Info, label: "About", href: "#" },
     { icon: Mail, label: "Contact", href: "#" },
   ];

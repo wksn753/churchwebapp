@@ -1,12 +1,14 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
   reactCompiler: true,
   images: {
-    domains: [
-      "external-content.duckduckgo.com",
-      "get.pxhere.com", // the actual image source
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "external-content.duckduckgo.com",
+        pathname: "/**",
+      },
     ],
   },
 };
